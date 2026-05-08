@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Soma</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="calc-container">
+        <h2>Somar Números</h2>
+        
+        <div class="input-group">
+            <input type="number" id="num1" placeholder="Primeiro número">
+            <span class="operator">+</span>
+            <input type="number" id="num2" placeholder="Segundo número">
+        </div>
+
+        <button onclick="calcularSoma()">Calcular Resultado</button>
+
+        <div class="result-box">
+            Resultado: <span id="resultado">0</span>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

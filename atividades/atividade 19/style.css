@@ -1,0 +1,54 @@
+/* --- ESTILOS PADRÃO (MOBILE FIRST) --- */
+/* Estes estilos aplicam-se a telemóveis (menos de 600px) */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    background-color: #f0f2f5;
+    text-align: center;
+}
+
+header {
+    background-color: #2c3e50;
+    color: white;
+    padding: 20px;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: 1fr; /* Uma única coluna no telemóvel */
+    gap: 20px;
+    padding: 20px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+footer {
+    padding: 20px;
+    font-size: 0.9rem;
+    color: #666;
+}
+
+/* --- MEDIA QUERY: TABLETS (Mínimo 600px) --- */
+@media (min-width: 600px) {
+    header { background-color: #2980b9; } /* Muda a cor para sinalizar */
+    
+    .grid-container {
+        grid-template-columns: 1fr 1fr; /* Duas colunas em tablets */
+    }
+}
+
+/* --- MEDIA QUERY: DESKTOP (Mínimo 1024px) --- */
+@media (min-width: 1024px) {
+    header { background-color: #27ae60; } /* Muda a cor para sinalizar */
+
+    .grid-container {
+        grid-template-columns: repeat(4, 1fr); /* Quatro colunas em desktops */
+        max-width: 1200px;
+        margin: 0 auto;
+    }
+}

@@ -1,0 +1,103 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    background-color: #1a1a1a; /* Fundo escuro para destacar as fotos */
+    color: #fff;
+    padding: 50px 20px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+header p {
+    color: #888;
+    margin-top: 10px;
+}
+
+/* GRID SISTEMA */
+.gallery-wrapper {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+/* CARD ESTILIZAÇÃO */
+.image-card {
+    position: relative;
+    height: 350px;
+    border-radius: 15px;
+    overflow: hidden;
+    cursor: pointer;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+.image-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+}
+
+/* OVERLAY (Efeito ao passar o mouse) */
+.overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: linear-gradient(transparent, rgba(0,0,0,0.9));
+    overflow: hidden;
+    width: 100%;
+    height: 0;
+    transition: .5s ease;
+}
+
+.image-card:hover .overlay {
+    height: 100%; /* Sobe o fundo escuro cobrindo a foto */
+}
+
+.image-card:hover img {
+    transform: scale(1.1); /* Zoom suave na imagem */
+}
+
+/* TEXTO DENTRO DO CARD */
+.text {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    opacity: 0;
+    transition: opacity 0.4s ease;
+}
+
+.image-card:hover .text {
+    opacity: 1;
+}
+
+.text h3 {
+    font-size: 1.5rem;
+    margin-bottom: 5px;
+    color: #3498db;
+}
+
+.text p {
+    font-size: 0.9rem;
+    color: #ccc;
+}

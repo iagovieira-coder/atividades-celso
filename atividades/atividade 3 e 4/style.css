@@ -1,0 +1,61 @@
+/* Definições de Cores e Tipografia */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9;
+    display: flex;
+    justify-content: center;
+    padding: 50px;
+}
+
+/* Estilização do Formulário */
+form {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 15px; /* Bordas arredondadas */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 300px;
+}
+
+h2 {
+    text-align: center;
+    color: #333;
+}
+
+/* Espaçamento dos campos */
+div {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #555;
+}
+
+/* Estilização dos Inputs */
+input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px; /* Bordas arredondadas nos campos */
+    box-sizing: border-box; /* Garante que o padding não quebre a largura */
+}
+
+/* Estilização do Botão */
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease; /* Transição para o hover */
+}
+
+/* Efeito Hover no Botão */
+button:hover {
+    background-color: #218838;
+}

@@ -1,0 +1,63 @@
+/* Configurações Gerais */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8fafc;
+    display: flex;
+    justify-content: center;
+    padding-top: 50px;
+}
+
+.table-container {
+    width: 90%;
+    max-width: 800px;
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+    text-align: center;
+    color: #1e293b;
+    margin-bottom: 20px;
+}
+
+/* Estilização da Tabela */
+table {
+    width: 100%;
+    border-collapse: collapse; /* Remove espaços entre as bordas */
+    margin-top: 10px;
+}
+
+th, td {
+    text-align: left;
+    padding: 12px 15px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+/* Cabeçalho da Tabela */
+th {
+    background-color: #3b82f6;
+    color: white;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    letter-spacing: 0.05em;
+}
+
+/* Efeito de Zebrado (linhas alternadas) */
+tbody tr:nth-child(even) {
+    background-color: #f1f5f9;
+}
+
+/* Efeito Hover na linha */
+tbody tr:hover {
+    background-color: #e2e8f0;
+    transition: background-color 0.2s;
+}
+
+/* Destaque para a Nota Final */
+td:last-child {
+    font-weight: bold;
+    color: #2563eb;
+}
